@@ -1,0 +1,3 @@
+Here’s the updated diagram showing a **serial full adder** — just one 1-bit adder that processes bits one at a time, with the carry output fed back as the carry input for the next bit. You can click or open the image card above to view or download it.
+
+This setup reflects how you'd implement a serial adder in hardware or simulation: a single full adder reused across cycles, ideal for low-resource designs. If you want, I can help you write the VHDL for this serial version too!
